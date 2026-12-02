@@ -4,7 +4,7 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import "./index.css";
-import { AuthSessionInitializer } from "./session";
+import { AuthSessionInitializer } from "./Session";
 
 import { SignIn } from "./SignIn";
 import { SignUp } from "./SignUp";
