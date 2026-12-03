@@ -22,5 +22,3 @@ A full-stack personal notes web application built with **React (Vite)** and **Su
 - **Deployment:** Vercel
 
 ---
-├── vercel.json           # Vercel SPA rewrite rules
-└── package.json          # Project dependencies and scripts
