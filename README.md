@@ -2,7 +2,7 @@
 
 A full-stack personal notes web application built with **React (Vite)** and **Supabase**, deployed on **Vercel**. Users can register, log in securely, and manage their private notes with full create, read, update, and delete (CRUD) support.
 
-**Live Demo:** [https://notes-app-psi-roan.vercel.app/](https://notes-app-psi-roan.vercel.app/)
+**Live Demo:** [CLICK HERE](https://notes-app-psi-roan.vercel.app/)
 
 ---
 
