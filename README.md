@@ -1,16 +1,26 @@
-# React + Vite
+# My Secure Notes
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack personal notes web application built with **React (Vite)** and **Supabase**, deployed on **Vercel**. Users can register, log in securely, and manage their private notes with full create, read, update, and delete (CRUD) support.
 
-Currently, two official plugins are available:
+**Live Demo:** [https://notes-app-psi-roan.vercel.app/](https://notes-app-psi-roan.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **User Authentication:** Sign up with name, email, and password confirmation, plus secure login and logout powered by Supabase Auth.
+- **Protected Routes:** Restricts access to the notes dashboard so only authenticated users can view or manage notes.
+- **Full Notes CRUD:** Create notes with a title and body, edit existing notes inline, and delete notes with instant UI feedback and toast notifications.
+- **SPA Client-Side Routing:** Configured with `vercel.json` rewrites so page refreshes on any route load cleanly without 404 errors.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+- **Frontend:** React, Vite, React Router, CSS
+- **Backend & Auth:** Supabase (PostgreSQL Database + Authentication)
+- **Deployment:** Vercel
+
+---
+├── vercel.json           # Vercel SPA rewrite rules
+└── package.json          # Project dependencies and scripts
